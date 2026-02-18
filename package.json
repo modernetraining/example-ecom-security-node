@@ -1,0 +1,25 @@
+{
+  "name": "@example-ecom/security",
+  "version": "0.1.0",
+  "description": "Shared Passport.js JWT middleware for Keycloak OAuth2 validation",
+  "main": "index.js",
+  "scripts": {
+    "test": "nyc mocha --recursive test/**/*.test.js",
+    "lint": "eslint lib/ test/"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "dependencies": {
+    "@example-ecom/common": "file:../example-ecom-common-node",
+    "passport": "0.5.3",
+    "passport-jwt": "4.0.0",
+    "jsonwebtoken": "8.5.1",
+    "jwks-rsa": "2.1.5"
+  },
+  "devDependencies": {
+    "mocha": "9.2.2",
+    "chai": "4.3.7",
+    "sinon": "14.0.2",
+    "eslint": "7.32.0",
+    "nyc": "15.1.0"
+  }
+}
