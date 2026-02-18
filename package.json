@@ -5,9 +5,12 @@
   "main": "index.js",
   "scripts": {
     "test": "nyc mocha --recursive test/**/*.test.js",
-    "lint": "eslint lib/ test/"
+    "lint": "eslint lib/ test/",
+    "preinstall": "node scripts/check-node-version.js"
   },
-  "engines": { "node": ">=20.0.0" },
+  "engines": {
+    "node": ">=20.0.0 <23.0.0"
+  },
   "dependencies": {
     "@example-ecom/common": "file:../example-ecom-common-node",
     "passport": "0.5.3",
